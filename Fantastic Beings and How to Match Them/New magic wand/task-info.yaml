@@ -1,0 +1,32 @@
+type: edu
+files:
+  - name: src/index.html
+    visible: true
+    learner_created: false
+  - name: src/style.css
+    visible: true
+    learner_created: false
+  - name: src/script.js
+    visible: true
+    learner_created: false
+  - name: test/test.js
+    visible: false
+    learner_created: false
+  - name: src/html5_validation.html
+    visible: true
+    learner_created: true
+  - name: src/html5_validation_2.html
+    visible: true
+    learner_created: true
+  - name: src/html5_validation_3.html
+    visible: true
+    learner_created: true
+  - name: src/html_dialog.html
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/230/stages/1154/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 09 Aug 2025 17:25:41 UTC"
+record: 7

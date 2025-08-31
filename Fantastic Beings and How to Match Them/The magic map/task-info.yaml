@@ -1,0 +1,28 @@
+type: edu
+files:
+  - name: src/index.html
+    visible: true
+    learner_created: false
+  - name: test/test.js
+    visible: false
+    learner_created: false
+  - name: src/board-bg.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: src/style.css
+    visible: true
+    learner_created: true
+  - name: src/script.js
+    visible: true
+    learner_created: true
+  - name: src/state-panel-bg.png
+    visible: true
+    is_binary: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/230/stages/1152/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 03 Aug 2025 10:56:35 UTC"
+record: 2

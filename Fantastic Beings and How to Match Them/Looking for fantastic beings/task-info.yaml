@@ -1,0 +1,40 @@
+type: edu
+files:
+  - name: src/index.html
+    visible: true
+    learner_created: false
+  - name: test/test.js
+    visible: false
+    learner_created: false
+  - name: src/style.css
+    visible: true
+    learner_created: true
+  - name: src/script.js
+    visible: true
+    learner_created: true
+  - name: src/beings/zouwu.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: src/beings/kelpie.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: src/beings/swooping.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: src/beings/puffskein.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: src/beings/salamander.png
+    visible: true
+    is_binary: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/230/stages/1153/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 03 Aug 2025 11:33:35 UTC"
+record: 5

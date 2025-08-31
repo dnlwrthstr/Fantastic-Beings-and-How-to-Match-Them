@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fantastic Beings</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marmelad&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="board">
+    <div id="status-bar">
+        <div id="beings-for-win">
+            <img src="../../img/beings/zouwu.png" alt="zouwu" class="icon" />
+            <span class="zouwu"></span>
+            <img src="../../img/beings/kelpie.png" alt="kelpie" class="icon" />
+            <span class="kelpie"></span>
+        </div>
+        <div id="moves">
+            <span>Moves</span>
+            <span id="moves-value"></span>
+        </div>
+        <div id="score">
+            <span>Score:</span>
+            <span id="score-value"></span>
+        </div>
+    </div>
+    <table id="map">
+    </table>
+    <div id="game-footer">Swap animals to form a sequence of three in a row</div>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,9 @@
+content:
+  - Theory
+  - charCodeAt()
+  - Surrogate pairs
+  - Unicode address of a character
+  - String.fromCodePoint() vs String.fromCharCode()
+  - Code unit value in UTF-16
+  - Are they close neighbors
+  - Surrogate pair check

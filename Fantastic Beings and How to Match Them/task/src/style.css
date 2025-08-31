@@ -1,0 +1,166 @@
+html, body {
+    font-family: 'Marmelad', sans-serif;
+    font-size: clamp(14px, 3vh, 50px);
+    height: 100%;
+    position: relative;
+    width: 100%;
+}
+
+html, body, div, table, tbody, tr, td, img {
+    margin: 0;
+    padding: 0;
+    border: 0 none;
+}
+
+#board {
+    background-attachment: fixed;
+    background-image: url("../../img/board-bg.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+}
+
+#status-bar {
+    background-image: url("../../img/state-panel-bg.png");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    background-size: auto 10vw;
+    height: 10vw;
+    width: 100%;
+    display: flex;
+    align-items: self-start;
+    justify-content: center;
+    padding: 1vw 4vw;
+    box-sizing: border-box;
+    position: relative;
+}
+
+#moves,
+#score,
+#beings-for-win {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column; /* stack label and number */
+    align-items: center; /* center horizontally */
+    justify-content: center; /* center vertically */
+    text-align: center;
+    color: #fff; /* ensure text contrasts with blue */
+}
+
+#score {
+    display: inline-flex;
+    gap: 8px; /* space between spans */
+    left: 60%;
+    flex-direction: row;
+    vertical-align: top;
+}
+
+#beings-for-win {
+    display: flex;
+    left: 37%;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+#beings-for-win .icon {
+    display: block;
+    height: clamp(32px, 6vh, 72px);
+    width: auto;
+    aspect-ratio: 1 / 1;
+}
+
+#beings-for-win span {
+    line-height: 1; /* avoid extra line box space */
+    margin: 0;
+}
+
+#game-footer {
+    background-image: url("../../img/game-footer.png");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-attachment: fixed;
+    background-size: 100% 8vh;
+    height: 8vh;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+#map {
+    height: 60vh;
+    margin: 3vh auto 0 auto;
+    table-layout: fixed;
+    width: 60vh;
+}
+
+#map .cell {
+    background-color: rgba(103, 101, 168, 0.4);
+    border: 1px solid rgb(103, 101, 168);
+}
+
+#map .cell img {
+    width: 70%; /* reduced by 30% */
+    display: block; /* allow centering */
+    margin: 0 auto; /* center within the cell */
+    pointer-events: none; /* ensure hover and click target the cell itself for tests */
+    transition: transform 500ms ease; /* smooth hover growth only on the board */
+}
+
+/* Enlarge creature image by 10% on hover, only within the board */
+#map .cell:hover img {
+    transform: scale(1.1);
+}
+
+#map .cell.selected,
+#map .cell:hover {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#map .cell:hover {
+    background-image: url("../../img/cell-hover-bg.png");
+}
+
+#map .cell.selected {
+    background-image: url("../../img/cell-selected-bg.png") !important;
+}
+
+/* Disappearance animation overlay for matched creatures */
+#map .cell.disappearing {
+    position: relative;
+}
+#map .cell.disappearing::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 70%;
+    height: 70%;
+    transform: translate(-50%, -50%);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    pointer-events: none;
+    animation: vanish-frames 800ms steps(1) forwards;
+}
+
+@keyframes vanish-frames {
+    0%   { background-image: url("../../img/frame_0_delay-0.07s.png"); }
+    16.67% { background-image: url("../../img/frame_1_delay-0.07s.png"); }
+    33.33% { background-image: url("../../img/frame_2_delay-0.07s.png"); }
+    50%  { background-image: url("../../img/frame_3_delay-0.07s.png"); }
+    66.67% { background-image: url("../../img/frame_4_delay-0.07s.png"); }
+    83.33% { background-image: url("../../img/frame_5_delay-0.07s.png"); }
+    100% { background-image: url("../../img/frame_6_delay-0.07s.png"); }
+}

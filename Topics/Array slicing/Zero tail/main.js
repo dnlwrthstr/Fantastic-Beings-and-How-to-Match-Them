@@ -1,0 +1,3 @@
+function removeTail(array) {
+
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Fantastic Beings</title>
+    <style>
+        .cell {
+            border: 1px solid rgb(103, 101, 168);
+            background-color: rgba(103, 101, 168, 0.4);
+            width: 20%;
+            height: 20%;
+            box-sizing: border-box;
+        }
+        #map {
+            height: 60vh;
+            width: 60vh;
+            margin: 3vh auto 0;
+            position: relative;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <div id="board">
+        <table id="map">
+        </table>
+    </div>
+
+    <script>
+        // Include the script.js content here
+        window.renderMap = function(rowsCount, colsCount) {
+            let tbl = document.getElementById('map');
+            let cl = document.getElementsByClassName('cell');
+            for (let i = 0; i < rowsCount; i++) {
+                let row = document.createElement('tr');
+                tbl.appendChild(row)
+                for (let j = 0; j < colsCount; j++) {
+                    let cell = document.createElement('td');
+                    cell.classList.add('cell');
+                    row.appendChild(cell);
+                }
+            }
+        }
+
+        window.clearMap = function() {
+            let tbl = document.getElementById('map');
+            tbl.innerHTML = '';
+        }
+
+        const rowsCount = 5;
+        const colsCount = 5;
+
+        // Render the map
+        window.renderMap(rowsCount, colsCount);
+        
+        // Count cells with 'cell' class
+        console.log('Number of cells with class "cell":', document.getElementsByClassName('cell').length);
+    </script>
+</body>
+</html>
